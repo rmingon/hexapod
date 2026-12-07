@@ -2,7 +2,7 @@
 
 <p align="center">
   Open hardware walking robot built around MG996R servos: a custom servo control board,<br>
-  ESP32 firmware with Wi-Fi and LIDAR, and 3D printable frames with six or four legs.
+  ESP32 firmware with Wi-Fi and LIDAR, and a 3D printable four leg frame.
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 | | |
 |---|---|
 | Actuators | TowerPro MG996R, three per leg |
-| Frames | Six legs (18 servos) or four legs (12 servos) |
+| Frame | Four legs (12 servos). An earlier six leg frame (18 servos) is retired |
 | Controller board | `servo_control`: ESP32-WROOM-32 and ATmega2560 on one I2C bus, 18 servo outputs |
 | Power | Two 18650 cells in series with on-board charger, or 9 V DC jack |
 | Sensors | YDLIDAR X4 over UART, GY-87 IMU header on I2C |
@@ -35,7 +35,7 @@
 
 | Part | Status |
 |---|---|
-| Six leg frame | Assembled, with the board fitted and the 18 servos wired |
+| Six leg frame | Retired. It was assembled with the board and 18 servos; its printable parts are no longer in the repository |
 | Four leg frame | CAD complete and collision checked, not printed yet |
 | `servo_control` board | Schematic and layout done in KiCad 7. The power stage has open review points, see [Electronics](#electronics) |
 | ESP32 firmware | Wi-Fi, UDP listener and LIDAR control are in place. The servo driver still targets the earlier PCA9685 board |
@@ -48,7 +48,6 @@ code/                  ESP32 firmware (PlatformIO, Arduino framework)
 servo_control/code/    ATmega2560 firmware (AVR, Eclipse project)
 pcb/servo_control/     KiCad project of the controller board
 pcb/lib/               ESP32-WROOM-32 symbol, footprint and 3D model
-stl/                   Printable parts of the six leg frame
 stl/quadruped/         Printable parts of the four leg frame, with build notes
 datasheet/             MG996R datasheet
 docs/images/           Renders and animations used in this page
@@ -91,7 +90,7 @@ Files, quantities, hardware list and assembly notes are in [stl/quadruped](stl/q
 
 ### Six leg frame
 
-The original frame for 18 servos. Its parts are in [stl](stl).
+The original frame for 18 servos, now replaced by the four leg frame. Its printable parts were removed from the repository and remain in the git history, up to commit `8756e27`.
 
 <p align="center">
   <img src="on_her_legs.jpg" alt="Six leg frame with the board fitted" width="420">
