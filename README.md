@@ -18,6 +18,7 @@
 - [Electronics](#electronics)
 - [Firmware](#firmware)
 - [Roadmap](#roadmap)
+- [License](#license)
 
 ## Overview
 
@@ -165,3 +166,15 @@ What it does today:
 - [ ] Servo firmware for the ATmega2560 and its I2C protocol with the ESP32
 - [ ] Inverse kinematics and gaits
 - [ ] Replace the ESP32 with a Kendryte K210
+
+## License
+
+Copyright (c) 2023-2026 Ronan Mingon. Source location: https://github.com/rmingon/hexapod
+
+| Part | License |
+|---|---|
+| Controller board (`pcb/servo_control/`) | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
+| Printable parts (`stl/`), documentation and images | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| Firmware (`code/`, `servo_control/code/`) | [MIT](LICENSES/MIT.txt) |
+
+Third-party files keep their own terms: the AsyncUDP library in `code/lib/AsyncUDP` (LGPL 2.1, from arduino-esp32), the ESP32-WROOM-32 library parts in `pcb/lib` and the MG996R datasheet. See [LICENSE](LICENSE) for the details.

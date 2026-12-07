@@ -1,0 +1,38 @@
+Hexapod
+Copyright (c) 2023-2026 Ronan Mingon
+Source location: https://github.com/rmingon/hexapod
+
+This repository holds hardware, mechanical parts and firmware. Each part is
+licensed separately. The full license texts are in the LICENSES folder.
+
+  Part                                     License
+  ---------------------------------------  ------------------------------------
+  Controller board                         CERN-OHL-S-2.0
+    pcb/servo_control/                     (CERN Open Hardware Licence Version 2,
+                                           Strongly Reciprocal)
+
+  Mechanical parts and documentation       CC-BY-SA-4.0
+    stl/ (six leg and four leg frames)     (Creative Commons Attribution-
+    docs/, images, README files            ShareAlike 4.0 International)
+
+  Firmware written for this project        MIT
+    code/src/, code/lib/Led/,
+    code/lib/Lidar/, code/lib/Servo/,
+    servo_control/code/
+
+Third-party material, not covered by the licenses above and kept under the
+terms of its authors:
+
+  code/lib/AsyncUDP/    Async UDP library by Me-No-Dev, from the
+                        arduino-esp32 project, LGPL 2.1 (LICENSES/LGPL-2.1.txt)
+  pcb/lib/              ESP32-WROOM-32 symbol, footprint and 3D model
+                        (module by Espressif), under the terms of the library
+                        they were taken from
+  datasheet/            MG996R datasheet, (c) TowerPro
+
+Libraries fetched at build time, such as the Adafruit PWM Servo Driver
+Library, keep their own licenses.
+
+CERN-OHL-S-2.0 note: if you make or distribute boards based on this design,
+you must keep the source location above on the product or its documentation
+and share your modified design files under the same licence.
