@@ -16,10 +16,10 @@ Printable frame for a walker with 4 legs and 12 servos (3 joints per leg). It ca
 
 | File | Quantity | Size | Solid volume | Print orientation |
 |---|---|---|---|---|
-| `plaque_inferieure_x1.stl` | 1 | 164 x 124 x 4 | 77.7 cm3 | Flat, as exported |
-| `plaque_superieure_x1.stl` | 1 | 164 x 124 x 32 | 85.1 cm3 | Flat, board supports pointing up |
-| `support_coxa_A_x2.stl` | 2 | 72 x 66.5 x 32 | 28.5 cm3 | Lay the 6 mm servo flange on the bed |
-| `support_coxa_B_x2.stl` | 2 | 72 x 66.5 x 32 | 28.5 cm3 | Lay the 6 mm servo flange on the bed |
+| `bottom_plate_x1.stl` | 1 | 164 x 124 x 4 | 77.7 cm3 | Flat, as exported |
+| `top_plate_x1.stl` | 1 | 164 x 124 x 32 | 85.1 cm3 | Flat, board supports pointing up |
+| `coxa_support_A_x2.stl` | 2 | 72 x 66.5 x 32 | 28.5 cm3 | Lay the 6 mm servo flange on the bed |
+| `coxa_support_B_x2.stl` | 2 | 72 x 66.5 x 32 | 28.5 cm3 | Lay the 6 mm servo flange on the bed |
 | `femur_x4.stl` | 4 | 84 x 24 x 6 | 10.3 cm3 | Flat, as exported |
 | `tibia_x4.stl` | 4 | 122 x 34 x 6 | 15.2 cm3 | Flat, as exported |
 
