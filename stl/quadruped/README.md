@@ -6,7 +6,11 @@ Printable frame for a walker with 4 legs and 12 servos (3 joints per leg). It ca
   <img src="../../docs/images/quadruped_iso.png" alt="Four leg frame, isometric view" width="640">
 </p>
 
-> Status: CAD only. The assembly is collision checked over the joint travel, but nothing has been printed or assembled yet, so there are no validated print settings or fits.
+> Status: printed and assembled with the `servo_control` board and 12 MG996R servos. Print settings and fits are not documented yet.
+
+<p align="center">
+  <img src="../../docs/images/build_iso.jpg" alt="Assembled four leg frame" width="640">
+</p>
 
 ## Parts to print
 
@@ -101,6 +105,5 @@ A trot gait was run through the joints of the CAD assembly: diagonal legs move t
 
 ## Limitations
 
-- Nothing has been printed yet.
 - The parts have sharp edges (no fillets) and the screws are not modelled.
 - With 4 legs, 6 of the 18 servo outputs of the board stay free.
