@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <a href="https://makerworld.com/en/models/3794226-open-hardware-quadruped-robot-for-12-mg996r-servos"><img src="https://img.shields.io/badge/Download_on-MakerWorld-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" alt="Download on MakerWorld"></a>
+</p>
+
+<p align="center">
   <img src="docs/images/quadruped_walk.gif" alt="Four leg frame walking a trot gait in CAD" width="760">
 </p>
 
@@ -96,7 +100,7 @@ The frame printed and assembled, with the `servo_control` board on the top plate
   <img src="docs/images/build_leg.jpg" alt="Close-up of a femur and tibia with their servos" width="62%">
 </p>
 
-Files, quantities, hardware list and assembly notes are in [stl/quadruped](stl/quadruped/README.md).
+Files, quantities, hardware list and assembly notes are in [stl/quadruped](stl/quadruped/README.md). The printable parts are also on [MakerWorld](https://makerworld.com/en/models/3794226-open-hardware-quadruped-robot-for-12-mg996r-servos).
 
 ### Six leg frame
 
