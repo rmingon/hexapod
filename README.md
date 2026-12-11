@@ -36,7 +36,7 @@
 | Part | Status |
 |---|---|
 | Six leg frame | Retired. It was assembled with the board and 18 servos; its printable parts are no longer in the repository |
-| Four leg frame | CAD complete and collision checked, not printed yet |
+| Four leg frame | Printed and assembled with the board and 12 servos, see the [photos](#four-leg-frame) |
 | `servo_control` board | Schematic and layout done in KiCad 7. The power stage has open review points, see [Electronics](#electronics) |
 | ESP32 firmware | Wi-Fi, UDP listener and LIDAR control are in place. The servo driver still targets the earlier PCA9685 board |
 | ATmega2560 firmware | Placeholder |
@@ -50,7 +50,7 @@ pcb/servo_control/     KiCad project of the controller board
 pcb/lib/               ESP32-WROOM-32 symbol, footprint and 3D model
 stl/quadruped/         Printable parts of the four leg frame, with build notes
 datasheet/             MG996R datasheet
-docs/images/           Renders and animations used in this page
+docs/images/           Renders, animations and photos used in this page
 ```
 
 ## Mechanics
@@ -85,6 +85,16 @@ A compact frame for 12 servos. Each leg has three joints (coxa, femur, tibia) an
 | Tibia | 90 degrees outward, 20 degrees inward |
 
 The animation at the top of this page is a trot gait driven through the joints of the CAD assembly: 50 mm stride, 28 mm foot lift, feet moving on straight lines. No part interferes at any of the checked poses of the cycle.
+
+The frame printed and assembled, with the `servo_control` board on the top plate and its 12 MG996R servos:
+
+<p align="center">
+  <img src="docs/images/build_iso.jpg" alt="Assembled four leg frame, front three quarter view" width="760">
+</p>
+<p align="center">
+  <img src="docs/images/build_top.jpg" alt="Assembled four leg frame seen from above, with the servo_control board" width="37%">
+  <img src="docs/images/build_leg.jpg" alt="Close-up of a femur and tibia with their servos" width="62%">
+</p>
 
 Files, quantities, hardware list and assembly notes are in [stl/quadruped](stl/quadruped/README.md).
 
@@ -161,7 +171,7 @@ What it does today:
 - [x] 2S Li-ion charger
 - [x] Servo signals moved to an ATmega2560
 - [x] Four leg frame for 12 servos (CAD)
-- [ ] Print and assemble the four leg frame
+- [x] Print and assemble the four leg frame
 - [ ] Servo firmware for the ATmega2560 and its I2C protocol with the ESP32
 - [ ] Inverse kinematics and gaits
 - [ ] Replace the ESP32 with a Kendryte K210
